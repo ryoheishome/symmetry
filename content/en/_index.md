@@ -10,7 +10,7 @@ I am an Associate Professor in the Department of Applied Physics, The University
 ---
 
 ### Contact
-- Email: `kobayashir061 [at] gmail.com`
+- Email: `ryohei.k [at] ap.t.u-tokyo.ac.jp`
 
 ### Links
 - arXiv: https://arxiv.org/a/kobayashi_r_1.html

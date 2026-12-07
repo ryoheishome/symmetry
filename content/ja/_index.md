@@ -11,7 +11,7 @@ title: "ホーム"
 ---
 
 ### 連絡先
-- Email: `kobayashir061 [at] gmail.com`
+- Email: `ryohei.k [at] ap.t.u-tokyo.ac.jp`
 
 ### Links
 - arXiv: https://arxiv.org/a/kobayashi_r_1.html
