@@ -25,7 +25,7 @@
 
 ---
 
-### Oxford “Symmetry Seminar” — 招待講演（2回）
+### Oxford “Symmetry Seminar” — 招待講演（3回）
 - **セミナーシリーズ**: https://sites.google.com/view/symmetryseminar/home  
 - **動画**: 
   - Talk 1: https://www.youtube.com/watch?v=r7RITb5RqPI
