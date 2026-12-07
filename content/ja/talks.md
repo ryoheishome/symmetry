@@ -30,3 +30,4 @@
 - **動画**: 
   - Talk 1: https://www.youtube.com/watch?v=r7RITb5RqPI
   - Talk 2: https://www.youtube.com/watch?v=qVIslcyXrfU
+  - Talk 3: https://www.youtube.com/watch?v=zhWEHI1D-PE

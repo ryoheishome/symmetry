@@ -52,3 +52,7 @@ defaultContentLanguageInSubdir = true
         name = "講演の記録"
         url = "ja/talks/"
         weight = 40
+     [[languages.ja.menu.main]]
+        name = "講義"
+        url = "ja/lecture/"
+        weight = 50
